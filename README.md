@@ -13,7 +13,7 @@
 
 <p align="left">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,sql,git,github,jupyter,postgresql" />
+<img src="https://skillicons.dev/icons?i=python,c,sql,git,github,jupyter,postgresql" />
 
 </p>
 
@@ -41,18 +41,6 @@
 | 🚦 **Traffic Violation Detection**  | YOLO-based detection of traffic violations             |
 | 👁️ **Vision Transformer**          | CIFAR-10 image classification using ViT                |
 | 🎙️ **Speech-to-Text + AI Summary** | Speech recognition with denoising and AI summarization |
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Yogeshv09&show_icons=true&theme=tokyonight" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yogeshv09&layout=compact&theme=tokyonight" />
-
-</p>
 
 ---
 
