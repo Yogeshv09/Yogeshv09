@@ -9,23 +9,6 @@
 
 ---
 
-## 🛠️ Languages and Tools
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=python,c,sql,git,github,jupyter,postgresql" />
-
-</p>
-
-### 📊 Data Science & Machine Learning
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=python" />
-
-</p>
-
-**NumPy • Pandas • Matplotlib • Seaborn • Scikit-learn**
 
 ### 🤖 AI / Deep Learning
 
