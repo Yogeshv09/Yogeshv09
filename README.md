@@ -12,7 +12,7 @@
 
 ### 🤖 AI / Deep Learning
 
-**CNN • RNN • Transformers • Vision Transformers • YOLO • Computer Vision • NLP • RAG**
+**CNN • RNN • Transformers • Vision Transformers • YOLO  • NLP • RAG**
 
 ---
 
